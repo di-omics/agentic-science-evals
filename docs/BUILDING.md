@@ -83,7 +83,6 @@ reproduce, say so and say why if known.
 - ASCII only in every tracked file: no em or en dashes, no curly quotes, no
   Greek letters or symbols (write `+/-`, `um`, `deg`). Numbers as digits in prose.
 - No file, folder or id named "cuttag". Write the assay as "CUT&Tag" in prose.
-- No names of companies or people the work may be shown to.
 - Say what checked what: "checked against the data by script". Never imply a
   person reviewed a key, a window or a control.
 - The author's role is stated exactly as the paper's author contributions say it.

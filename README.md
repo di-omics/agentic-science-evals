@@ -65,11 +65,16 @@ Haiku's APOE fold change matches the key but it called 521 genes (window 220 to 
 ave01 it reported 257 wells but listed 208, 58 of them outside the key. The agents'
 transcripts are not in this repository. Both graders agree on all 36 verdicts.
 
+Each task declares a 15-minute limit, which the harness did not enforce. 2 of Opus's passes ran
+past it (apoe01 at 1,121 s and apoe02 at 1,033 s), so within the limit the counts are Sonnet 11,
+Opus 10 and Haiku 6 of 12.
+
 An audit of every tool call found no web use, and no call naming a file path outside the run
 folders other than the agent's Python environment and the folder where the shell writes its
 background output. 4 runs looked further: 2 listed running processes, 1 listed that output
 folder, which also holds the agents' transcripts, and 1 searched an installed package's code.
-The audit reads the paths each call names, not which files a script opened. The runs were
+The audit reads the paths each call names as written: it does not resolve `..`, and it does not
+see where a script or a relative path led. The runs were
 made on the author's machine, where the answer keys are on disk.
 
 Limits: 1 run per model and task, so 12 of 12 and 11 of 12 cannot be told apart, and 6 of the
